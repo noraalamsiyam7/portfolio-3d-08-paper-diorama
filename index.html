@@ -1,85 +1,525 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sadia Afrin — Illustrator & Storyteller | Portfolio 3D 08 Paper Diorama (Demo)</title>
-<meta name="description" content="Demo portfolio 08: Paper Diorama. Warm illustrated stories for books, brands, and personal portfolios with a handmade soul.">
-<meta property="og:title" content="Sadia Afrin — Illustrator & Storyteller"><meta property="og:description" content="Warm illustrated stories for books, brands, and personal portfolios with a handmade soul."><meta property="og:type" content="website">
-<style>:root{--bg:#fff7e6;--panel:rgba(255,255,255,.86);--ink:#3b2314;--muted:#8a6a52;--accent:#db2777;--accent2:#f59e0b;--font:Georgia,serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);overflow-x:hidden}
-a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
-header{position:fixed;inset:0 0 auto;z-index:20;backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}.logo{font-weight:900;letter-spacing:.02em}.logo b{color:var(--accent)}
-.links{display:flex;gap:20px;font-size:15px;color:var(--muted)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#08110a;font-weight:800;border:0;box-shadow:0 14px 34px color-mix(in srgb,var(--accent) 38%,transparent)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);box-shadow:none}
-.hero{min-height:100svh;display:grid;align-items:center;padding:118px 0 72px;position:relative;isolation:isolate}
-#scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2;opacity:.95}.hero:after{content:'';position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,var(--bg));z-index:-1}
-.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 13px;border-radius:999px;background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);color:var(--muted);font-size:14px}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px var(--accent)}
-h1{font-size:clamp(44px,8vw,96px);line-height:.95;margin:22px 0 16px;letter-spacing:-.04em;max-width:900px}h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(18px,2.4vw,24px);line-height:1.55;color:var(--muted);max-width:720px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px;max-width:760px}.stat,.card{background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);border-radius:22px;padding:20px;backdrop-filter:blur(14px)}
-.stat strong{font-size:30px;display:block}.stat span,.card p{color:var(--muted);line-height:1.6}
-section{padding:84px 0}h2{font-size:clamp(32px,5vw,56px);letter-spacing:-.03em;margin:0 0 14px}.sub{color:var(--muted);font-size:18px;line-height:1.65;max-width:760px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{transform-style:preserve-3d;transition:transform .35s ease,border-color .35s}.card:hover{transform:perspective(900px) rotateX(4deg) rotateY(-5deg) translateY(-6px);border-color:var(--accent)}
-.thumb{height:170px;border-radius:16px;margin-bottom:18px;background:radial-gradient(circle at 25% 20%,var(--accent),transparent 34%),radial-gradient(circle at 80% 30%,var(--accent2),transparent 38%),linear-gradient(135deg,color-mix(in srgb,var(--accent) 55%,#111),color-mix(in srgb,var(--accent2) 55%,#111));position:relative;overflow:hidden}
-.thumb:after{content:attr(data-n);position:absolute;right:16px;bottom:8px;font-size:64px;font-weight:900;color:rgba(255,255,255,.35)}
-.tag{display:inline-block;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);font-size:13px;font-weight:700}
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.step{padding:20px;border-radius:20px;background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.step b{color:var(--accent);font-size:28px}
-.faq details{background:var(--panel);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:16px;padding:18px 20px;margin-top:12px}.faq summary{cursor:pointer;font-weight:800;min-height:28px}.faq p{color:var(--muted);line-height:1.65}
-.cta{text-align:center;padding:56px 24px;border-radius:30px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 28%,var(--panel)),color-mix(in srgb,var(--accent2) 24%,var(--panel)));border:1px solid color-mix(in srgb,var(--ink) 16%,transparent)}
-footer{padding:34px 0 96px;color:var(--muted);border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
-.stickybar{display:none}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
-@media(max-width:820px){.links{display:none}.grid,.process{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr;gap:8px}.stat{padding:13px}.stat strong{font-size:21px}.stat span{font-size:12px}section{padding:60px 0}.stickybar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:30}.stickybar a{min-height:52px;display:grid;place-items:center;border-radius:16px;font-weight:900;background:var(--accent);color:#08110a}.stickybar a:last-child{background:var(--panel);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 24%,transparent);backdrop-filter:blur(14px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-</style></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sadia Afrin — Illustrator, Rajshahi | Portfolio Demo 08 Scrapbook Corkboard</title>
+<meta name="description" content="DEMO portfolio 08: a scrapbook corkboard for fictional Rajshahi illustrator Sadia Afrin, with a layered paper-diorama 3D parallax scene, taped polaroids and pinned notes.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Verdana,Geneva,Tahoma,sans-serif;font-size:16px;line-height:1.6;color:#3f2a17;overflow-x:hidden;padding-bottom:96px;
+background:
+ radial-gradient(circle at 18% 22%,rgba(120,72,20,.20) 0 2px,transparent 3px),
+ radial-gradient(circle at 72% 64%,rgba(120,72,20,.18) 0 2px,transparent 3px),
+ radial-gradient(circle at 44% 86%,rgba(255,255,255,.14) 0 2px,transparent 3px),
+ linear-gradient(160deg,#d9a05b,#c98a45 45%,#b97a38);
+background-size:46px 46px,58px 58px,38px 38px,100% 100%}
+a{color:#9a3412}
+:focus-visible{outline:3px solid #7c2d12;outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff7e6;padding:14px 18px;z-index:99;border-radius:10px}
+.skip:focus{left:8px}
+.board{max-width:1220px;margin:18px auto;padding:26px 22px 8px;border:14px solid #7c4a21;border-radius:18px;box-shadow:inset 0 0 0 4px #a1622d,inset 0 0 90px rgba(90,50,10,.55),0 30px 60px rgba(60,35,5,.45);
+background:
+ radial-gradient(circle at 12% 30%,rgba(90,50,10,.16) 0 2px,transparent 3px),
+ radial-gradient(circle at 84% 18%,rgba(90,50,10,.14) 0 2px,transparent 3px),
+ linear-gradient(165deg,#e0aa63,#cf9450 55%,#c0823f);
+background-size:42px 42px,54px 54px,100% 100%}
+.hand{font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive}
+h1,h2,h3{line-height:1.15;margin:0 0 12px}
+h2{font-size:clamp(28px,4.4vw,42px)}
+p{margin:0 0 14px}
+.paper{background:linear-gradient(180deg,#fffdf4,#fff6df);border-radius:6px;box-shadow:0 14px 28px rgba(70,40,5,.35);position:relative;padding:26px}
+.pin::before{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ef4444 45%,#991b1b);box-shadow:0 4px 6px rgba(0,0,0,.4);z-index:3}
+.tape::after{content:"";position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);width:120px;height:30px;background:repeating-linear-gradient(45deg,rgba(254,240,138,.85) 0 8px,rgba(253,224,71,.75) 8px 16px);border-left:2px dashed rgba(161,98,7,.5);border-right:2px dashed rgba(161,98,7,.5);opacity:.9;z-index:3}
+.demo-ribbon{display:inline-block;background:#7c2d12;color:#ffedd5;font-weight:800;letter-spacing:.12em;padding:8px 14px;border-radius:4px;transform:rotate(-1.5deg);box-shadow:3px 3px 0 rgba(0,0,0,.3);font-size:13px}
+.hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:26px;align-items:stretch;margin-bottom:30px}
+.hero-note{transform:rotate(-1deg)}
+.hero-note h1{font-size:clamp(42px,6.4vw,72px);color:#7c2d12;margin-top:14px}
+.lead{font-size:18px}
+.stickers{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.sticker{display:inline-grid;place-items:center;min-height:48px;padding:10px 16px;font-weight:800;font-size:14px;color:#431407;background:#fde68a;clip-path:polygon(50% 0,61% 12%,76% 5%,79% 20%,94% 20%,90% 35%,100% 45%,90% 56%,96% 71%,82% 74%,82% 90%,67% 84%,56% 97%,46% 86%,31% 95%,29% 79%,13% 84%,15% 68%,0 59%,10% 47%,3% 33%,18% 30%,20% 14%,35% 20%);transform:rotate(-3deg)}
+.sticker:nth-child(2){background:#fbcfe8;transform:rotate(3deg)}
+.sticker:nth-child(3){background:#bbf7d0;transform:rotate(-1deg)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 22px;border-radius:10px;border:3px solid #7c2d12;background:#fff7e6;color:#7c2d12;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 #7c2d12;cursor:pointer;font:inherit}
+.btn.primary{background:#15803d;border-color:#14532d;color:#fff;box-shadow:4px 4px 0 #14532d}
+.btn.warm{background:#ea580c;color:#fff}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #7c2d12}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.stat{background:#fff;border:2px dashed #d97706;border-radius:10px;padding:14px;text-align:center;transform:rotate(-1deg)}
+.stat:nth-child(2){transform:rotate(1.2deg)}
+.stat b{display:block;font-size:26px;color:#c2410c}.stat span{font-size:13px;font-weight:700;color:#78716c}
+/* diorama polaroid */
+.diorama{background:#fff;padding:16px 16px 12px;border-radius:4px;box-shadow:0 22px 44px rgba(70,40,5,.45);transform:rotate(1.2deg);position:relative;display:flex;flex-direction:column}
+.diorama .frame{position:relative;flex:1;min-height:420px;border-radius:3px;overflow:hidden;background:linear-gradient(180deg,#bae6fd,#fef3c7)}
+.diorama canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.diorama figcaption{font-size:20px;text-align:center;padding:14px 6px 6px;color:#57534e}
+section{margin:34px 0}
+.section-head{max-width:720px;margin:0 auto 22px;text-align:center;background:rgba(255,247,230,.94);padding:22px 24px;border-radius:8px;box-shadow:0 12px 26px rgba(70,40,5,.35);transform:rotate(-.6deg);position:relative}
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 22px}
+.filters button{min-height:52px;padding:12px 20px;border-radius:999px;border:3px solid #7c2d12;background:#fff7e6;font:inherit;font-weight:800;color:#7c2d12;cursor:pointer;box-shadow:3px 3px 0 #7c2d12}
+.filters button[aria-pressed="true"]{background:#7c2d12;color:#ffedd5}
+/* polaroid gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.polaroid{background:#fff;padding:14px 14px 10px;border-radius:4px;box-shadow:0 16px 32px rgba(70,40,5,.4);position:relative;text-align:left;font:inherit;color:inherit;cursor:pointer;width:100%;transition:transform .25s ease}
+.polaroid:nth-child(odd){transform:rotate(-2deg)}
+.polaroid:nth-child(even){transform:rotate(1.8deg)}
+.polaroid:hover,.polaroid:focus-visible{transform:rotate(0) translateY(-5px)}
+.polaroid[hidden]{display:none}
+.polaroid .art{height:210px;border-radius:3px;overflow:hidden}
+.polaroid .art svg{width:100%;height:100%;display:block}
+.polaroid .cap{font-size:19px;padding:12px 4px 4px;color:#44403c}
+.polaroid .cat{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c2410c;padding:0 4px 8px}
+/* services notes */
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.note-card{padding:34px 24px 24px;border-radius:4px;box-shadow:0 16px 30px rgba(70,40,5,.38);position:relative}
+.note-card:nth-child(1){background:linear-gradient(180deg,#fef9c3,#fde68a);transform:rotate(-1.6deg)}
+.note-card:nth-child(2){background:linear-gradient(180deg,#fce7f3,#fbcfe8);transform:rotate(1.3deg)}
+.note-card:nth-child(3){background:linear-gradient(180deg,#dcfce7,#bbf7d0);transform:rotate(-1deg)}
+.note-card h3{font-size:26px}
+.price{font-size:28px;font-weight:900;color:#9a3412}
+ul{margin:0 0 16px;padding-left:22px}li{margin:7px 0}
+/* process tickets */
+.tickets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ticket{background:#fff7e6;border:2px dashed #b45309;border-radius:10px;padding:20px;box-shadow:0 12px 24px rgba(70,40,5,.32);position:relative}
+.ticket:nth-child(odd){transform:rotate(-1.2deg)}.ticket:nth-child(even){transform:rotate(1.1deg)}
+.ticket b.num{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#c2410c;color:#fff;font-size:21px;margin-bottom:12px;box-shadow:0 5px 10px rgba(0,0,0,.3)}
+/* notebook order card */
+.notebook{max-width:860px;margin:0 auto;padding:38px 34px 30px 58px;border-radius:6px;box-shadow:0 20px 40px rgba(70,40,5,.42);position:relative;transform:rotate(-.4deg);
+background:
+ linear-gradient(90deg,transparent 0 42px,rgba(239,68,68,.55) 42px 44px,transparent 44px),
+ repeating-linear-gradient(180deg,#fffef7 0 31px,#bfdbfe 31px 32px)}
+.notebook::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:18px;background:radial-gradient(circle at 9px 26px,#c0823f 0 7px,transparent 8px);background-size:18px 52px;background-repeat:repeat-y}
+label{font-weight:800;display:block;margin:16px 0 6px}
+input,textarea,select{width:100%;min-height:54px;border:2px solid #d6a05a;border-radius:10px;padding:13px 15px;font:inherit;background:rgba(255,255,255,.92);color:#3f2a17}
+textarea{min-height:118px;resize:vertical}
+details{background:#fff7e6;border:2px dashed #d97706;border-radius:10px;margin:12px auto;max-width:860px;box-shadow:0 10px 20px rgba(70,40,5,.28)}
+summary{min-height:54px;display:flex;align-items:center;padding:13px 18px;font-weight:800;cursor:pointer}
+details p{padding:0 18px 18px}
+footer{text-align:center;color:#fff7e6;font-weight:700;padding:22px 16px;text-shadow:1px 1px 2px rgba(0,0,0,.5)}
+/* modal */
+dialog{border:none;border-radius:10px;padding:0;width:min(560px,calc(100vw - 28px));box-shadow:0 30px 70px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(60,35,5,.65)}
+.modal-in{background:#fff;padding:18px 18px 24px;position:relative}
+.modal-art{height:320px;border-radius:4px;overflow:hidden;background:#fef3c7}
+.modal-art svg{width:100%;height:100%;display:block}
+.modal-close{position:absolute;top:26px;right:26px;width:52px;height:52px;border-radius:50%;border:3px solid #7c2d12;background:#fff7e6;font-size:24px;font-weight:900;cursor:pointer;color:#7c2d12;z-index:2}
+/* sticky mobile CTA */
+.cta-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,247,230,.97);border-top:3px solid #7c2d12;box-shadow:0 -12px 28px rgba(70,40,5,.4)}
+.cta-bar a{flex:1;min-height:54px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;font-weight:900;text-decoration:none;border:3px solid #7c2d12;color:#7c2d12;background:#fff}
+.cta-bar a.wa{background:#15803d;border-color:#14532d;color:#fff}
+@media(max-width:900px){
+ body{padding-bottom:92px}
+ .board{margin:10px;padding:18px 14px 4px;border-width:9px}
+ .hero{grid-template-columns:1fr}
+ .hero-note{transform:rotate(-.5deg)}
+ .diorama{transform:rotate(.5deg)}
+ .diorama .frame{min-height:330px}
+ .gallery,.notes{grid-template-columns:1fr}
+ .polaroid:nth-child(odd){transform:rotate(-.6deg)}
+ .polaroid:nth-child(even){transform:rotate(.6deg)}
+ .note-card:nth-child(n),.ticket:nth-child(n),.section-head,.notebook{transform:rotate(0)}
+ .tickets{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .stat{padding:10px 6px}.stat b{font-size:20px}
+ .paper{padding:22px 18px}
+ .notebook{padding:30px 18px 26px 46px}
+ .cta-bar{display:flex}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .polaroid,.note-card,.ticket,.hero-note,.diorama,.section-head,.notebook{transform:none}
+}
+</style>
+</head>
 <body>
-<header><div class="wrap"><nav><a class="logo" href="#top">Sadia<b>.</b> <small>#08</small></a><div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a></div><a class="btn" href="#contact">WhatsApp</a></nav></div></header>
-<main id="top">
-<section class="hero"><canvas id="scene" data-scene="diorama" aria-hidden="true"></canvas><div class="wrap">
-<span class="eyebrow"><span class="dot"></span> Available for new projects · Rajshahi, Bangladesh · Demo #08 Paper Diorama</span>
-<h1>Sadia Afrin<br><span class="grad">Illustrator & Storyteller</span></h1>
-<p class="lead">Warm illustrated stories for books, brands, and personal portfolios with a handmade soul.</p>
-<div class="actions"><a class="btn" href="#contact">Start on WhatsApp</a><a class="btn ghost" href="#work">View selected work</a></div>
-<div class="stats"><div class="stat"><strong>3+</strong><span>Demo case studies</span></div><div class="stat"><strong>48h</strong><span>Demo reply target</span></div><div class="stat"><strong>100%</strong><span>Mobile-first design</span></div></div>
-</div></section>
-<section id="work"><div class="wrap"><h2 class="reveal">Selected work</h2><p class="sub reveal">Problem → work → outcome. All names, numbers and outcomes on this page are demo placeholders — replace with real, permitted client proof before launch.</p><div class="grid"><article class="card reveal"><div class="thumb" data-n="01"></div><span class="tag">Demo case study</span><h3>Children Book Series</h3><p>Layered paper-style scenes.<br><strong>Demo outcome: print-ready artwork</strong></p></article><article class="card reveal"><div class="thumb" data-n="02"></div><span class="tag">Demo case study</span><h3>Bakery Brand Art</h3><p>Menu and packaging illustrations.<br><strong>Demo outcome: friendly shelf presence</strong></p></article><article class="card reveal"><div class="thumb" data-n="03"></div><span class="tag">Demo case study</span><h3>Family Portrait</h3><p>Personalised story portrait.<br><strong>Demo outcome: gift-ready keepsake</strong></p></article></div></div></section>
-<section id="services"><div class="wrap"><h2 class="reveal">Services</h2><p class="sub reveal">Clear offers so visitors know exactly what they can book.</p><div class="grid"><article class="card reveal"><span class="tag">Service 1</span><h3>Book Illustration</h3><p>Demo service description. Replace with the client's real offer, process, timeline, and starting price if they want it public.</p></article><article class="card reveal"><span class="tag">Service 2</span><h3>Brand Illustration</h3><p>Demo service description. Replace with the client's real offer, process, timeline, and starting price if they want it public.</p></article><article class="card reveal"><span class="tag">Service 3</span><h3>Custom Portraits</h3><p>Demo service description. Replace with the client's real offer, process, timeline, and starting price if they want it public.</p></article></div></div></section>
-<section id="process"><div class="wrap"><h2 class="reveal">Simple process</h2><div class="process">
-<div class="step reveal"><b>01</b><h3>Listen</h3><p>Goal, audience and deadline on WhatsApp.</p></div>
-<div class="step reveal"><b>02</b><h3>Preview</h3><p>Phone-first design preview for approval.</p></div>
-<div class="step reveal"><b>03</b><h3>Build</h3><p>Content, pages, forms and tracking.</p></div>
-<div class="step reveal"><b>04</b><h3>Launch</h3><p>Test every button, then publish and hand over.</p></div></div></div></section>
-<section id="faq"><div class="wrap faq"><h2 class="reveal">Questions</h2>
-<details class="reveal"><summary>How do I start?</summary><p>Tap WhatsApp and send your goal, deadline and any reference you like. Demo note: replace the placeholder contact with the client's real number.</p></details>
-<details class="reveal"><summary>Can I edit it myself later?</summary><p>Yes — the premium version can include an admin panel for text, photos, projects, prices and FAQ.</p></details>
-<details class="reveal"><summary>Is this a real person?</summary><p>No. This is demo portfolio #08 (Paper Diorama) with fictional demo details, created to choose a design direction.</p></details>
-</div></section>
-<section id="contact"><div class="wrap"><div class="cta reveal"><h2>Let's build yours</h2><p class="sub" style="margin:auto">One tap to WhatsApp, or send the form details: name, service, budget range and deadline.</p><div class="actions" style="justify-content:center"><a class="btn" href="#contact" aria-label="WhatsApp placeholder">WhatsApp (add real number)</a><a class="btn ghost" href="#work">See work again</a></div></div></div></section>
-</main>
-<footer><div class="wrap">© Demo Portfolio #08 — Paper Diorama · Sadia Afrin · Rajshahi, Bangladesh · Fictional demo details, replace before client launch.</div></footer>
-<div class="stickybar"><a href="#contact">WhatsApp</a><a href="#work">View Work</a></div>
+<a class="skip" href="#gallery">Skip to gallery</a>
+<div class="board">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="paper pin tape hero-note">
+      <span class="demo-ribbon">★ DEMO · Serial 08 · Scrapbook Corkboard</span>
+      <h1 class="hand">Sadia Afrin</h1>
+      <p class="lead"><strong>Illustrator &amp; storyteller in Rajshahi.</strong> I draw warm, handmade pictures for children’s books, brands and gifts — mango trees, river boats, grandmother’s courtyard and all the small Bangladeshi joys in between.</p>
+      <div class="stickers"><span class="sticker">100% demo person</span><span class="sticker">Rajshahi, Bangladesh</span><span class="sticker">Books · Brands · Gifts</span></div>
+      <div class="btns">
+        <a class="btn primary" href="https://wa.me/8801000000000?text=Hi%20Sadia%20(DEMO)%2C%20I%20want%20an%20illustration" target="_blank" rel="noopener">WhatsApp (placeholder)</a>
+        <a class="btn warm" href="#gallery">See the polaroids ↓</a>
+        <a class="btn" href="#order">Order a drawing</a>
+      </div>
+      <div class="stats" aria-label="Demo statistics">
+        <div class="stat"><b>140+</b><span>demo illustrations</span></div>
+        <div class="stat"><b>9</b><span>demo book projects</span></div>
+        <div class="stat"><b>7 days</b><span>demo typical delivery</span></div>
+      </div>
+    </div>
+
+    <figure class="diorama tape" style="margin:0">
+      <div class="frame" aria-label="Animated layered paper diorama: sun, hills, a house and flowers moving at different depths">
+        <canvas id="diorama3d"></canvas>
+      </div>
+      <figcaption class="hand">my paper village — move your mouse / scroll, the layers drift ✿ (demo artwork)</figcaption>
+    </figure>
+  </header>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="gal-t">
+    <div class="section-head pin">
+      <h2 class="hand" id="gal-t">Pinned polaroids</h2>
+      <p>Tap any polaroid to see it bigger. All six are fictional demo pieces — real work goes here with client permission.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter gallery">
+      <button data-filter="all" aria-pressed="true">All pieces</button>
+      <button data-filter="children" aria-pressed="false">Children’s books</button>
+      <button data-filter="editorial" aria-pressed="false">Editorial</button>
+      <button data-filter="brand" aria-pressed="false">Brand &amp; gifts</button>
+    </div>
+    <div class="gallery" id="gallery-grid">
+      <button class="polaroid tape" data-cat="children" data-title="The Mango Tree Promise" data-desc="Demo children’s-book spread: two friends, one very patient mango tree, and a promise kept every summer. Gouache-style shapes, big readable silhouettes for young readers.">
+        <span class="art"><svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="#bae6fd"/><circle cx="330" cy="52" r="34" fill="#fde047"/><path d="M0 200 Q110 150 220 195 T400 185 V260 H0Z" fill="#4ade80"/><rect x="178" y="128" width="20" height="80" fill="#92400e"/><circle cx="188" cy="102" r="58" fill="#16a34a"/><circle cx="150" cy="120" r="34" fill="#22c55e"/><circle cx="228" cy="118" r="36" fill="#15803d"/><circle cx="168" cy="96" r="9" fill="#f59e0b"/><circle cx="205" cy="82" r="9" fill="#f59e0b"/><circle cx="222" cy="126" r="9" fill="#f97316"/><circle cx="120" cy="212" r="13" fill="#fbbf24"/><rect x="108" y="224" width="24" height="26" rx="8" fill="#db2777"/><circle cx="262" cy="212" r="13" fill="#fbbf24"/><rect x="250" y="224" width="24" height="26" rx="8" fill="#2563eb"/></svg></span>
+        <span class="cap hand">The Mango Tree Promise</span><span class="cat">Children’s book · Demo</span>
+      </button>
+      <button class="polaroid" data-cat="editorial" data-title="Rickshaw Rain, Rajshahi" data-desc="Demo editorial illustration about monsoon streets: layered rain lines, a brave rickshaw-puller and puddles that reflect the whole city back at itself.">
+        <span class="art"><svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="#93c5fd"/><path d="M0 208 H400 V260 H0Z" fill="#64748b"/><ellipse cx="200" cy="232" rx="150" ry="16" fill="#bfdbfe" opacity=".8"/><path d="M120 190 L170 120 H245 L285 190" fill="none" stroke="#7c2d12" stroke-width="10"/><path d="M150 122 Q207 78 262 122" fill="#dc2626"/><circle cx="140" cy="205" r="26" fill="none" stroke="#111827" stroke-width="8"/><circle cx="275" cy="205" r="26" fill="none" stroke="#111827" stroke-width="8"/><circle cx="207" cy="140" r="16" fill="#fbbf24"/><rect x="192" y="155" width="30" height="38" rx="10" fill="#0ea5e9"/><g stroke="#eff6ff" stroke-width="4" stroke-linecap="round"><path d="M40 20 l-12 34"/><path d="M110 8 l-12 34"/><path d="M320 14 l-12 34"/><path d="M372 44 l-12 34"/><path d="M250 4 l-12 30"/></g></svg></span>
+        <span class="cap hand">Rickshaw Rain, Rajshahi</span><span class="cat">Editorial · Demo</span>
+      </button>
+      <button class="polaroid tape" data-cat="brand" data-title="Cha &amp; Adda — café mural set" data-desc="Demo brand set for a fictional café: menu spots, a wall mural and takeaway-cup art, all from one warm colour palette so the whole shop feels like one story.">
+        <span class="art"><svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="#fef3c7"/><circle cx="200" cy="128" r="86" fill="#fff7e6" stroke="#d97706" stroke-width="6"/><path d="M150 104 h92 v44 a46 40 0 0 1 -92 0Z" fill="#fff" stroke="#92400e" stroke-width="7"/><path d="M242 112 q42 8 0 40" fill="none" stroke="#92400e" stroke-width="7"/><path d="M176 84 q-12-18 0-34 M206 84 q-12-18 0-34" fill="none" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/><ellipse cx="196" cy="208" rx="72" ry="12" fill="#fcd34d"/><circle cx="86" cy="70" r="16" fill="#f472b6"/><circle cx="322" cy="196" r="18" fill="#34d399"/><circle cx="330" cy="64" r="12" fill="#60a5fa"/></svg></span>
+        <span class="cap hand">Cha &amp; Adda café set</span><span class="cat">Brand &amp; gifts · Demo</span>
+      </button>
+      <button class="polaroid" data-cat="children" data-title="Nodi the River Boat" data-desc="Demo picture-book character sheet: Nodi, a small boat with big feelings, in six expressions — sleepy, brave, storm-scared and sunset-happy.">
+        <span class="art"><svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="#ffedd5"/><circle cx="200" cy="96" r="52" fill="#fb923c"/><path d="M0 178 Q60 158 120 178 T240 178 T400 172 V260 H0Z" fill="#38bdf8"/><path d="M0 208 Q70 190 140 208 T280 208 T400 202 V260 H0Z" fill="#0284c7"/><path d="M118 176 L282 176 L248 216 H152Z" fill="#92400e"/><rect x="194" y="96" width="9" height="82" fill="#78350f"/><path d="M203 100 L262 168 H203Z" fill="#fff7e6"/><circle cx="182" cy="192" r="6" fill="#111827"/><circle cx="218" cy="192" r="6" fill="#111827"/><path d="M186 204 Q200 214 214 204" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round"/></svg></span>
+        <span class="cap hand">Nodi the River Boat</span><span class="cat">Children’s book · Demo</span>
+      </button>
+      <button class="polaroid tape" data-cat="editorial" data-title="Grandmother’s Courtyard" data-desc="Demo editorial piece on slow afternoons: pitha steam, a sleeping cat, and shadows drawn longer than the day really was.">
+        <span class="art"><svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="#fde68a"/><path d="M40 210 V96 L140 44 L240 96 V210Z" fill="#fff7e6"/><path d="M24 100 L140 36 L256 100 L236 112 L140 58 L44 112Z" fill="#b45309"/><rect x="116" y="140" width="48" height="70" fill="#92400e"/><rect x="62" y="122" width="36" height="36" fill="#7dd3fc"/><rect x="184" y="122" width="36" height="36" fill="#7dd3fc"/><path d="M0 210 H400 V260 H0Z" fill="#86efac"/><ellipse cx="310" cy="222" rx="42" ry="16" fill="#f97316"/><circle cx="348" cy="210" r="15" fill="#f97316"/><path d="M338 198 l6-14 8 12 M352 198 l8-12 6 14" fill="#f97316"/><circle cx="70" cy="52" r="26" fill="#f59e0b"/></svg></span>
+        <span class="cap hand">Grandmother’s Courtyard</span><span class="cat">Editorial · Demo</span>
+      </button>
+      <button class="polaroid" data-cat="brand" data-title="Eid Card Pack — 6 designs" data-desc="Demo gift set: six Eid greeting cards with crescent, lantern and sweet motifs, print-ready with bleed and a matching envelope pattern.">
+        <span class="art"><svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="#134e4a"/><path d="M238 52 a66 66 0 1 0 34 112 a54 54 0 1 1-34-112Z" fill="#fde68a"/><path d="M292 66 l7 18 19 1-15 12 5 18-16-11-16 11 5-18-15-12 19-1Z" fill="#fbbf24"/><g fill="#fde68a"><circle cx="60" cy="52" r="5"/><circle cx="120" cy="34" r="4"/><circle cx="340" cy="196" r="5"/><circle cx="84" cy="208" r="4"/><circle cx="160" cy="226" r="5"/></g><rect x="168" y="168" width="64" height="52" rx="14" fill="#f59e0b"/><rect x="188" y="146" width="24" height="24" rx="6" fill="#b45309"/><circle cx="200" cy="194" r="13" fill="#fff7e6"/></svg></span>
+        <span class="cap hand">Eid Card Pack</span><span class="cat">Brand &amp; gifts · Demo</span>
+      </button>
+    </div>
+    <p id="filter-status" role="status" aria-live="polite" style="text-align:center;font-weight:700;color:#fff7e6;text-shadow:1px 1px 2px rgba(0,0,0,.5)"></p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="serv-t">
+    <div class="section-head pin">
+      <h2 class="hand" id="serv-t">Pinned service notes</h2>
+      <p>Demo prices in taka. Every job starts with a rough sketch you approve before colour — no surprises.</p>
+    </div>
+    <div class="notes">
+      <article class="note-card pin"><h3 class="hand">Single illustration</h3><p class="price">from ৳3,500 <small>(demo)</small></p><ul><li>One finished artwork, print + web files</li><li>Rough sketch approval first</li><li>2 revision rounds</li></ul><a class="btn" href="https://wa.me/8801000000000?text=Single%20illustration%20(DEMO)" target="_blank" rel="noopener">Ask on WhatsApp</a></article>
+      <article class="note-card pin"><h3 class="hand">Children’s book</h3><p class="price">from ৳45,000 <small>(demo)</small></p><ul><li>Character sheet + 12–16 spreads</li><li>Cover design included</li><li>Print-ready PDF handover</li></ul><a class="btn warm" href="https://wa.me/8801000000000?text=Childrens%20book%20(DEMO)" target="_blank" rel="noopener">Ask on WhatsApp</a></article>
+      <article class="note-card pin"><h3 class="hand">Brand &amp; gift set</h3><p class="price">from ৳12,000 <small>(demo)</small></p><ul><li>Menu, packaging or card set</li><li>One palette across every piece</li><li>Source files included</li></ul><a class="btn" href="https://wa.me/8801000000000?text=Brand%20set%20(DEMO)" target="_blank" rel="noopener">Ask on WhatsApp</a></article>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section aria-labelledby="proc-t">
+    <div class="section-head pin"><h2 class="hand" id="proc-t">How a drawing happens</h2><p>Four little tickets, pinned in order.</p></div>
+    <div class="tickets">
+      <div class="ticket"><b class="num">1</b><h3 class="hand">Tell the story</h3><p>WhatsApp me the idea, size and deadline. I reply with questions, not a bill.</p></div>
+      <div class="ticket"><b class="num">2</b><h3 class="hand">Rough sketch</h3><p>You see the composition in pencil first. Move things now — it is cheap now.</p></div>
+      <div class="ticket"><b class="num">3</b><h3 class="hand">Colour &amp; texture</h3><p>Paper grain, warm light, tiny details. One mid-way preview to check the mood.</p></div>
+      <div class="ticket"><b class="num">4</b><h3 class="hand">Files, with love</h3><p>Print PDF + web PNGs, named clearly, plus a small thank-you sketch (demo promise).</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section aria-labelledby="faq-t">
+    <div class="section-head pin"><h2 class="hand" id="faq-t">Questions on the board</h2></div>
+    <details open><summary>Can you draw my family / pet as a gift?</summary><p>Demo answer: yes — send 2–3 clear photos and tell me the mood (funny, warm, dreamy). Faces stay recognisable, backgrounds get storybook magic.</p></details>
+    <details><summary>Who owns the artwork?</summary><p>Demo answer: you get full use for the agreed purpose (book, brand, gift). I keep the right to show it in my portfolio unless we agree otherwise in writing.</p></details>
+    <details><summary>How do payment and delivery work?</summary><p>Demo answer: 50% to start, 50% on delivery, via bKash/Nagad/bank. Files arrive by Drive link; printed originals can be couriered inside Bangladesh.</p></details>
+  </section>
+
+  <!-- ORDER / CONTACT -->
+  <section id="order" aria-labelledby="order-t">
+    <div class="notebook tape">
+      <span class="demo-ribbon">DEMO order page</span>
+      <h2 class="hand" id="order-t" style="margin-top:14px">Write your order here ✎</h2>
+      <p>This notebook form is a demo — it checks your writing and shows a summary on this page, but sends nothing. For a real order, tap WhatsApp and paste the same details there.</p>
+      <form id="order-form" novalidate>
+        <label for="o-name">Your name</label>
+        <input id="o-name" autocomplete="name" placeholder="e.g. Farhana, Dhaka" required>
+        <label for="o-type">What shall I draw?</label>
+        <select id="o-type"><option>Single illustration (demo)</option><option>Children’s book (demo)</option><option>Brand &amp; gift set (demo)</option><option>Family / pet gift portrait (demo)</option></select>
+        <label for="o-msg">Tell me the story</label>
+        <textarea id="o-msg" placeholder="A birthday card for my mother — she loves her rooftop garden and our orange cat…" required></textarea>
+        <div class="btns">
+          <button class="btn warm" type="submit">Check my note (demo)</button>
+          <a class="btn primary" href="https://wa.me/8801000000000?text=Hi%20Sadia%20(DEMO)%2C%20I%20want%20to%20order%20an%20illustration" target="_blank" rel="noopener">Send via WhatsApp (placeholder)</a>
+        </div>
+        <p id="o-status" role="status" aria-live="polite" style="font-weight:700"></p>
+      </form>
+    </div>
+  </section>
+</div>
+
+<footer>© <span id="year"></span> Sadia Afrin — fictional DEMO portfolio 08 · Scrapbook Corkboard · No real person, prices or clients.</footer>
+
+<dialog id="lightbox" aria-labelledby="lb-title">
+  <div class="modal-in">
+    <button class="modal-close" id="lb-close" aria-label="Close preview">×</button>
+    <div class="modal-art" id="lb-art"></div>
+    <h2 class="hand" id="lb-title" style="margin-top:16px"></h2>
+    <p id="lb-desc"></p>
+    <a class="btn primary" href="https://wa.me/8801000000000?text=Hi%20Sadia%20(DEMO)%2C%20I%20liked%20a%20piece%20in%20your%20gallery" target="_blank" rel="noopener">I want something like this (demo)</a>
+  </div>
+</dialog>
+
+<nav class="cta-bar" aria-label="Quick actions">
+  <a href="#gallery">Gallery</a>
+  <a class="wa" href="https://wa.me/8801000000000?text=Hi%20Sadia%20(DEMO)" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="#order">Order</a>
+</nav>
+
 <script>
-const c=document.getElementById('scene'),x=c.getContext('2d');let W,H,t=0,mx=.5,my=.5;const scene=c.dataset.scene;
-const accent=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
-const accent2=getComputedStyle(document.documentElement).getPropertyValue('--accent2').trim();
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let pts=Array.from({length:130},()=>({a:Math.random()*Math.PI*2,r:60+Math.random()*340,z:Math.random(),s:.4+Math.random()*1.8}));
-function size(){W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio}size();addEventListener('resize',size);
-addEventListener('pointermove',e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight});
-function draw(){t+=reduced?0:.008;x.clearRect(0,0,W,H);const cx=W*(.68+(mx-.5)*.05),cy=H*(.46+(my-.5)*.05),d=devicePixelRatio;
- // glowing core
- let g=x.createRadialGradient(cx,cy,0,cx,cy,340*d);g.addColorStop(0,accent+'55');g.addColorStop(.55,accent2+'22');g.addColorStop(1,'transparent');x.fillStyle=g;x.beginPath();x.arc(cx,cy,340*d,0,7);x.fill();
- // orbit rings
- for(let i=0;i<4;i++){x.save();x.translate(cx,cy);x.rotate(t*(i%2?-.35:.45)+i*.7);x.scale(1,.34+i*.08);x.strokeStyle=(i%2?accent2:accent)+'88';x.lineWidth=1.4*d;x.beginPath();x.arc(0,0,(120+i*62)*d,0,7);x.stroke();x.restore()}
- // projected points by scene
- pts.forEach((p,i)=>{let px,py,sc=1;
-  if(scene==='tunnel'){p.z-=.0035;if(p.z<.02)p.z=1;let k=1/(p.z+.08);px=cx+Math.cos(p.a)*p.r*k*.32*d;py=cy+Math.sin(p.a)*p.r*k*.22*d;sc=k*.55}
-  else if(scene==='ring'){let a=p.a+t*1.4;px=cx+Math.cos(a)*300*d;py=cy+Math.sin(a)*105*d;sc=1.4+Math.sin(a)}
-  else if(scene==='cube'){let a=p.a+t;px=cx+Math.cos(a)*p.r*.8*d;py=cy+Math.sin(a*2)*p.r*.34*d;sc=1.2}
-  else{let a=p.a+t*(.5+p.s*.25);px=cx+Math.cos(a)*p.r*d;py=cy+Math.sin(a)*p.r*.42*d;sc=.7+p.s}
-  x.globalAlpha=.35+.65*Math.abs(Math.sin(t*2+i));x.fillStyle=i%3?accent:accent2;x.beginPath();x.arc(px,py,Math.max(1,p.s*sc*d),0,7);x.fill();x.globalAlpha=1});
- if(!reduced)requestAnimationFrame(draw)}draw();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.14});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.card').forEach(card=>{card.addEventListener('pointermove',e=>{if(reduced)return;const r=card.getBoundingClientRect(),rx=((e.clientY-r.top)/r.height-.5)*-8,ry=((e.clientX-r.left)/r.width-.5)*10;card.style.transform=`perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-6px)`});card.addEventListener('pointerleave',()=>card.style.transform='')});
-</script></body></html>
+(function(){
+"use strict";
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* ---------- gallery filter ---------- */
+var cards = Array.prototype.slice.call(document.querySelectorAll(".polaroid"));
+var status = document.getElementById("filter-status");
+document.querySelectorAll("[data-filter]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    var f = btn.getAttribute("data-filter"), shown = 0;
+    document.querySelectorAll("[data-filter]").forEach(function(b){
+      b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+    });
+    cards.forEach(function(c){
+      var show = f === "all" || c.getAttribute("data-cat") === f;
+      c.hidden = !show; if(show) shown++;
+    });
+    status.textContent = "Showing " + shown + " demo piece" + (shown === 1 ? "" : "s") + ".";
+  });
+});
+
+/* ---------- lightbox ---------- */
+var dlg = document.getElementById("lightbox");
+cards.forEach(function(c){
+  c.addEventListener("click", function(){
+    document.getElementById("lb-title").textContent = c.getAttribute("data-title");
+    document.getElementById("lb-desc").textContent = c.getAttribute("data-desc");
+    var art = document.getElementById("lb-art");
+    art.innerHTML = "";
+    var svg = c.querySelector(".art svg");
+    if(svg) art.appendChild(svg.cloneNode(true));
+    if(typeof dlg.showModal === "function") dlg.showModal();
+    else dlg.setAttribute("open","");
+  });
+});
+document.getElementById("lb-close").addEventListener("click", function(){ dlg.close(); });
+dlg.addEventListener("click", function(e){ if(e.target === dlg) dlg.close(); });
+
+/* ---------- order form (demo, local only) ---------- */
+document.getElementById("order-form").addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = document.getElementById("o-name").value.trim();
+  var type = document.getElementById("o-type").value;
+  var msg = document.getElementById("o-msg").value.trim();
+  var out = document.getElementById("o-status");
+  if(!name || !msg){ out.textContent = "Please write your name and the story first — then I can picture it."; return; }
+  out.textContent = "Lovely, " + name + "! Demo summary: " + type + " — “" + msg + "” Nothing was sent; paste this into WhatsApp for a real order.";
+});
+
+/* ================================================================
+   Layered paper diorama — genuine depth parallax on canvas.
+   Cut-paper layers (sky/sun/clouds -> far hills -> house/trees ->
+   near hills -> flower foreground) each shift by its own depth
+   factor with pointer + scroll, with soft drop shadows between
+   layers. DPR capped at 2; reduced-motion = one static frame;
+   fewer flowers/birds on small screens. No external images.
+   ================================================================ */
+var canvas = document.getElementById("diorama3d");
+var ctx = canvas.getContext("2d");
+var W = 0, H = 0, small = false;
+var targetX = 0, targetY = 0, curX = 0, curY = 0, scrollP = 0;
+
+function resize(){
+  var r = canvas.parentElement.getBoundingClientRect();
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = Math.max(280, r.width); H = Math.max(300, r.height);
+  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  small = W < 520;
+  if(reduced) draw(0);
+}
+function hill(baseY, amp, color, offX, seed){
+  ctx.save();
+  ctx.shadowColor = "rgba(70,40,5,.35)"; ctx.shadowBlur = 18; ctx.shadowOffsetY = 10;
+  ctx.fillStyle = color; ctx.beginPath();
+  ctx.moveTo(-60, H + 40);
+  for(var x = -60; x <= W + 60; x += 24){
+    var y = baseY + Math.sin((x + seed) * 0.008) * amp + Math.sin((x + seed) * 0.021) * amp * 0.35;
+    ctx.lineTo(x + offX, y);
+  }
+  ctx.lineTo(W + 60, H + 40); ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+function paperSpeckle(offX, depth){
+  ctx.save(); ctx.fillStyle = "rgba(255,255,255,.35)";
+  var n = small ? 26 : 52;
+  for(var i = 0; i < n; i++){
+    var x = ((i * 173.3 + depth * 90) % (W + 40)) - 20 + offX * 0.4;
+    var y = (i * 97.7) % H;
+    ctx.fillRect(x, y, 2.2, 2.2);
+  }
+  ctx.restore();
+}
+function draw(time){
+  var px = curX, py = curY + scrollP;
+  ctx.clearRect(0,0,W,H);
+  /* layer 0: sky paper */
+  var sky = ctx.createLinearGradient(0,0,0,H);
+  sky.addColorStop(0,"#7dd3fc"); sky.addColorStop(.55,"#bae6fd"); sky.addColorStop(1,"#fef3c7");
+  ctx.fillStyle = sky; ctx.fillRect(0,0,W,H);
+  paperSpeckle(px * 4, 0);
+
+  /* layer 1: sun + clouds (depth .06) */
+  var sx = W * 0.78 + px * 8, sy = H * 0.24 + py * 6;
+  ctx.save();
+  ctx.shadowColor = "rgba(217,119,6,.5)"; ctx.shadowBlur = 34;
+  ctx.fillStyle = "#fde047"; ctx.beginPath(); ctx.arc(sx, sy, Math.min(W,H)*0.11, 0, Math.PI*2); ctx.fill();
+  ctx.restore();
+  ctx.strokeStyle = "rgba(245,158,11,.85)"; ctx.lineWidth = 5; ctx.lineCap = "round";
+  for(var r = 0; r < 8; r++){
+    var a = r * Math.PI/4 + (reduced ? 0 : time * 0.12);
+    var rr = Math.min(W,H)*0.11;
+    ctx.beginPath();
+    ctx.moveTo(sx + Math.cos(a)*(rr+10), sy + Math.sin(a)*(rr+10));
+    ctx.lineTo(sx + Math.cos(a)*(rr+30), sy + Math.sin(a)*(rr+30));
+    ctx.stroke();
+  }
+  ctx.fillStyle = "rgba(255,255,255,.96)";
+  [[0.18,0.18,54],[0.46,0.12,40],[0.62,0.30,34]].forEach(function(c, i){
+    var cxp = W*c[0] + px*(10+i*4) + (reduced ? 0 : Math.sin(time*0.25+i)*8);
+    var cyp = H*c[1] + py*7;
+    ctx.save(); ctx.shadowColor = "rgba(70,90,120,.35)"; ctx.shadowBlur = 14; ctx.shadowOffsetY = 7;
+    ctx.beginPath();
+    ctx.ellipse(cxp, cyp, c[2], c[2]*0.42, 0, 0, Math.PI*2);
+    ctx.ellipse(cxp - c[2]*0.55, cyp + 6, c[2]*0.62, c[2]*0.34, 0, 0, Math.PI*2);
+    ctx.ellipse(cxp + c[2]*0.55, cyp + 6, c[2]*0.66, c[2]*0.36, 0, 0, Math.PI*2);
+    ctx.fill(); ctx.restore();
+  });
+  /* birds */
+  ctx.strokeStyle = "#334155"; ctx.lineWidth = 3;
+  var birds = small ? 3 : 5;
+  for(var b = 0; b < birds; b++){
+    var bx = W*(0.14 + b*0.13) + px*14 + (reduced ? 0 : Math.sin(time*0.8 + b)*10);
+    var by = H*(0.16 + (b%2)*0.07) + py*8 + (reduced ? 0 : Math.cos(time*1.6 + b)*4);
+    var flap = reduced ? 5 : 4 + Math.sin(time*6 + b)*3;
+    ctx.beginPath();
+    ctx.moveTo(bx-11, by+flap); ctx.quadraticCurveTo(bx-4, by-5, bx, by);
+    ctx.quadraticCurveTo(bx+4, by-5, bx+11, by+flap); ctx.stroke();
+  }
+
+  /* layer 2: far hills (depth .14) */
+  hill(H*0.58 + py*10, 26, "#86c98a", px*16, 120);
+  /* layer 3: mid hills + house + trees (depth .28) */
+  hill(H*0.70 + py*16, 22, "#4caf6d", px*30, 420);
+  var hx = W*0.40 + px*34, hy = H*0.70 + py*18, hs = Math.min(W,H)/340;
+  ctx.save();
+  ctx.shadowColor = "rgba(50,30,5,.45)"; ctx.shadowBlur = 20; ctx.shadowOffsetY = 12;
+  ctx.fillStyle = "#fff7e6"; ctx.fillRect(hx-62*hs, hy-78*hs, 124*hs, 84*hs);
+  ctx.fillStyle = "#c2410c";
+  ctx.beginPath(); ctx.moveTo(hx-78*hs, hy-74*hs); ctx.lineTo(hx, hy-128*hs); ctx.lineTo(hx+78*hs, hy-74*hs); ctx.closePath(); ctx.fill();
+  ctx.restore();
+  ctx.fillStyle = "#92400e"; ctx.fillRect(hx-17*hs, hy-46*hs, 34*hs, 52*hs);
+  ctx.fillStyle = "#fde68a";
+  ctx.fillRect(hx-50*hs, hy-60*hs, 26*hs, 26*hs); ctx.fillRect(hx+26*hs, hy-60*hs, 26*hs, 26*hs);
+  ctx.strokeStyle = "#92400e"; ctx.lineWidth = 3;
+  ctx.strokeRect(hx-50*hs, hy-60*hs, 26*hs, 26*hs); ctx.strokeRect(hx+26*hs, hy-60*hs, 26*hs, 26*hs);
+  /* trees beside house */
+  [[-0.24,1],[0.24,0.8],[-0.36,0.65]].forEach(function(t){
+    var tx = W*(0.40 + t[0]) + px*34, ty = H*0.72 + py*18, ts = hs*t[1];
+    ctx.save(); ctx.shadowColor = "rgba(20,60,25,.45)"; ctx.shadowBlur = 16; ctx.shadowOffsetY = 9;
+    ctx.fillStyle = "#78350f"; ctx.fillRect(tx-6*ts, ty-52*ts, 12*ts, 54*ts);
+    ctx.fillStyle = "#15803d"; ctx.beginPath(); ctx.arc(tx, ty-84*ts, 42*ts, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = "#22c55e"; ctx.beginPath(); ctx.arc(tx-28*ts, ty-60*ts, 28*ts, 0, Math.PI*2); ctx.fill();
+    ctx.beginPath(); ctx.arc(tx+28*ts, ty-62*ts, 30*ts, 0, Math.PI*2); ctx.fill();
+    ctx.restore();
+    ctx.fillStyle = "#f59e0b";
+    [[-18,-92],[12,-104],[24,-70],[-30,-64]].forEach(function(f){
+      ctx.beginPath(); ctx.arc(tx+f[0]*ts, ty+f[1]*ts, 6*ts, 0, Math.PI*2); ctx.fill();
+    });
+  });
+
+  /* layer 4: near hill + path (depth .5) */
+  hill(H*0.84 + py*24, 18, "#2e7d46", px*52, 800);
+  ctx.save();
+  ctx.fillStyle = "rgba(254,243,199,.92)";
+  ctx.beginPath();
+  ctx.moveTo(hx-16*hs + px*18, H*0.80 + py*22);
+  ctx.quadraticCurveTo(W*0.46 + px*58, H*0.92, W*0.40 + px*70, H + 10);
+  ctx.lineTo(W*0.60 + px*70, H + 10);
+  ctx.quadraticCurveTo(W*0.55 + px*58, H*0.92, hx+18*hs + px*18, H*0.80 + py*22);
+  ctx.closePath(); ctx.fill(); ctx.restore();
+
+  /* layer 5: flower foreground (depth .85) */
+  var flowers = small ? 16 : 30;
+  var cols = ["#ec4899","#f59e0b","#ffffff","#a78bfa","#ef4444"];
+  for(var i = 0; i < flowers; i++){
+    var fx = ((i * 149.7) % (W + 60)) - 30 + px * 88;
+    var fy = H * (0.86 + ((i * 37) % 13) / 100) + py * 34;
+    var sway = reduced ? 0 : Math.sin(time*1.8 + i) * 3;
+    var fr = 6 + (i % 3) * 2.4;
+    ctx.strokeStyle = "#166534"; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(fx, fy + 22); ctx.quadraticCurveTo(fx + sway, fy + 10, fx + sway, fy); ctx.stroke();
+    ctx.save(); ctx.shadowColor = "rgba(60,30,5,.4)"; ctx.shadowBlur = 8; ctx.shadowOffsetY = 4;
+    ctx.fillStyle = cols[i % cols.length];
+    for(var petal = 0; petal < 5; petal++){
+      var pa = petal * Math.PI*2/5;
+      ctx.beginPath();
+      ctx.arc(fx + sway + Math.cos(pa)*fr*0.75, fy + Math.sin(pa)*fr*0.75, fr*0.62, 0, Math.PI*2);
+      ctx.fill();
+    }
+    ctx.restore();
+    ctx.fillStyle = "#fde047"; ctx.beginPath(); ctx.arc(fx + sway, fy, fr*0.45, 0, Math.PI*2); ctx.fill();
+  }
+  paperSpeckle(px * 30, 5);
+}
+
+/* pointer + scroll parallax targets */
+var hero = canvas.parentElement;
+hero.addEventListener("pointermove", function(e){
+  var r = hero.getBoundingClientRect();
+  targetX = ((e.clientX - r.left) / r.width - 0.5) * 2;
+  targetY = ((e.clientY - r.top) / r.height - 0.5) * 2;
+});
+hero.addEventListener("pointerleave", function(){ targetX = 0; targetY = 0; });
+function onScroll(){
+  var r = hero.getBoundingClientRect();
+  var vh = window.innerHeight || 1;
+  scrollP = Math.max(-1, Math.min(1, (vh/2 - (r.top + r.height/2)) / vh)) * 0.7;
+}
+window.addEventListener("scroll", onScroll, {passive:true});
+onScroll();
+
+var raf = null, start = performance.now();
+function loop(now){
+  curX += (targetX - curX) * 0.055;
+  curY += (targetY - curY) * 0.055;
+  draw((now - start)/1000);
+  raf = requestAnimationFrame(loop);
+}
+resize();
+window.addEventListener("resize", resize);
+if(!reduced){
+  raf = requestAnimationFrame(loop);
+  document.addEventListener("visibilitychange", function(){
+    if(document.hidden){ if(raf) cancelAnimationFrame(raf); raf = null; }
+    else if(!raf){ raf = requestAnimationFrame(loop); }
+  });
+}
+})();
+</script>
+</body>
+</html>
