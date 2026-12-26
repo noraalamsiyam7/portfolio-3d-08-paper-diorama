@@ -31,6 +31,9 @@ Serial **08** of 10 portfolio demos. This is a **complete redesign**: it replace
 - `prefers-reduced-motion`: static diorama frame, no rotation, no smooth scrolling.
 - No external assets, fonts or images — CSS/SVG/canvas only.
 
+## Signature wow moment (masterpiece pass)
+**Pendulum polaroids + tape-peel lightbox.** Each polaroid hangs from its pin/tape point with damped spring physics: hover, keyboard focus or tap gives it a swing, drag-and-release throws it (a real >16px drag suppresses the lightbox, a clean tap still opens it). Opening the lightbox **peels the tape strip off** with a skew-and-lift animation while the paper pops in. Physics rAF runs only while something swings, gallery on-screen and tab visible; reduced-motion removes swing, peel and pop entirely.
+
 ## Replace-demo checklist (make it real)
 1. Replace Sadia Afrin, role, city, stats, gallery pieces, prices and FAQ answers with real, permitted details; remove every DEMO label only then.
 2. Replace the WhatsApp placeholder `8801000000000` with the client's real `wa.me` link and prefilled message.

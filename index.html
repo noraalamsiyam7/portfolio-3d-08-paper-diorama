@@ -132,6 +132,21 @@ dialog::backdrop{background:rgba(60,35,5,.65)}
  *,*::before,*::after{animation:none!important;transition:none!important}
  .polaroid,.note-card,.ticket,.hero-note,.diorama,.section-head,.notebook{transform:none}
 }
+
+/* WOW 08: pendulum polaroids + tape-peel lightbox */
+.polaroid{transform-origin:50% -22px;transition:box-shadow .25s ease;touch-action:pan-y;will-change:transform}
+.polaroid.swinging{box-shadow:0 26px 44px rgba(70,40,5,.5)}
+.polaroid:hover,.polaroid:focus-visible{transform:none}
+.modal-in{overflow:hidden}
+.tape-peel{position:absolute;top:-6px;left:50%;width:150px;height:36px;margin-left:-75px;z-index:4;pointer-events:none;transform-origin:8% 50%;
+ background:repeating-linear-gradient(45deg,rgba(254,240,138,.92) 0 8px,rgba(253,224,71,.82) 8px 16px);
+ border-left:2px dashed rgba(161,98,7,.55);border-right:2px dashed rgba(161,98,7,.55);box-shadow:0 4px 8px rgba(70,40,5,.25)}
+dialog[open] .tape-peel{animation:tapePeel .85s cubic-bezier(.3,.7,.3,1) .12s both}
+dialog[open] .modal-in{animation:paperPop .45s cubic-bezier(.2,1.4,.35,1) both}
+@keyframes tapePeel{0%{transform:rotate(-3deg) translateY(0);opacity:1}55%{transform:rotate(-38deg) translate(-46px,-20px) skewX(-12deg);opacity:.95}100%{transform:rotate(-64deg) translate(-120px,-46px) skewX(-20deg);opacity:0}}
+@keyframes paperPop{0%{transform:rotate(-2.4deg) translateY(26px) scale(.96)}100%{transform:rotate(0) translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){dialog[open] .tape-peel,dialog[open] .modal-in{animation:none}.tape-peel{display:none}.polaroid{will-change:auto}}
+
 </style>
 </head>
 <body>
@@ -169,7 +184,7 @@ dialog::backdrop{background:rgba(60,35,5,.65)}
   <section id="gallery" aria-labelledby="gal-t">
     <div class="section-head pin">
       <h2 class="hand" id="gal-t">Pinned polaroids</h2>
-      <p>Tap any polaroid to see it bigger. All six are fictional demo pieces — real work goes here with client permission.</p>
+      <p>Flick or drag a polaroid — it swings on its pin. Tap to peel the tape and see it bigger. All six are fictional demo pieces — real work goes here with client permission.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter gallery">
       <button data-filter="all" aria-pressed="true">All pieces</button>
@@ -264,7 +279,7 @@ dialog::backdrop{background:rgba(60,35,5,.65)}
 <footer>© <span id="year"></span> Sadia Afrin — fictional DEMO portfolio 08 · Scrapbook Corkboard · No real person, prices or clients.</footer>
 
 <dialog id="lightbox" aria-labelledby="lb-title">
-  <div class="modal-in">
+  <div class="modal-in"><span class="tape-peel" aria-hidden="true"></span>
     <button class="modal-close" id="lb-close" aria-label="Close preview">×</button>
     <div class="modal-art" id="lb-art"></div>
     <h2 class="hand" id="lb-title" style="margin-top:16px"></h2>
@@ -513,12 +528,71 @@ function loop(now){
 resize();
 window.addEventListener("resize", resize);
 if(!reduced){
+  var dioVisible = true;
+  function dioPlay(){ if(!raf && dioVisible && !document.hidden) raf = requestAnimationFrame(loop); }
+  function dioPause(){ if(raf) cancelAnimationFrame(raf); raf = null; }
   raf = requestAnimationFrame(loop);
-  document.addEventListener("visibilitychange", function(){
-    if(document.hidden){ if(raf) cancelAnimationFrame(raf); raf = null; }
-    else if(!raf){ raf = requestAnimationFrame(loop); }
-  });
+  document.addEventListener("visibilitychange", function(){ document.hidden ? dioPause() : dioPlay(); });
+  if("IntersectionObserver" in window) new IntersectionObserver(function(en){ dioVisible = en[0].isIntersecting; dioVisible ? dioPlay() : dioPause(); }).observe(canvas);
 }
+})();
+</script>
+<script>
+/* WOW 08 — pendulum physics: polaroids hang from their pin/tape point.
+   Hover/focus/tap gives an impulse, drag-and-release throws them; a damped
+   spring settles each back to its scrapbook rest angle. A real drag (>16px)
+   suppresses the lightbox click; a clean tap still opens it (tape peels).
+   rAF runs only while something is swinging, gallery on-screen, tab visible. */
+(function(){
+"use strict";
+if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+var cards=[].slice.call(document.querySelectorAll(".polaroid"));
+var grid=document.getElementById("gallery-grid");
+var state=cards.map(function(c,i){return{el:c,i:i,ang:rest(i),vel:0,drag:false,moved:0,sx:0,lx:0,suppress:false};});
+function rest(i){var phone=window.innerWidth<=900;return (i%2===0?-1:1)*(phone?0.6:(i%2===0?2:1.8));}
+var raf=null,visible=true,last=0;
+function paint(s){s.el.style.transform="rotate("+s.ang.toFixed(3)+"deg) translateY("+(-Math.min(8,Math.abs(s.ang)*1.1)).toFixed(1)+"px)";}
+function kick(s,v){s.vel+=v;s.el.classList.add("swinging");play();}
+function play(){if(!raf&&visible&&!document.hidden){last=performance.now();raf=requestAnimationFrame(step);}}
+function step(now){
+ raf=null;
+ var dt=Math.min(32,now-last||16)/16.7;last=now;var active=false;
+ state.forEach(function(s){
+  if(s.el.hidden)return;
+  if(!s.drag){
+   var acc=(rest(s.i)-s.ang)*0.045*dt; /* spring to rest */
+   s.vel=(s.vel+acc)*Math.pow(0.94,dt); /* paper damping */
+   s.ang+=s.vel*dt;
+   if(Math.abs(s.vel)>0.004||Math.abs(s.ang-rest(s.i))>0.02)active=true;
+   else{s.ang=rest(s.i);s.vel=0;s.el.classList.remove("swinging");}
+  }else active=true;
+  paint(s);
+ });
+ if(active&&visible&&!document.hidden)raf=requestAnimationFrame(step);
+}
+state.forEach(function(s){
+ paint(s);
+ s.el.addEventListener("pointerenter",function(e){if(e.pointerType==="mouse")kick(s,(e.offsetX>s.el.clientWidth/2?-1:1)*0.55);});
+ s.el.addEventListener("focus",function(){kick(s,0.5);});
+ s.el.addEventListener("pointerdown",function(e){s.drag=true;s.moved=0;s.sx=s.lx=e.clientX;s.vel=0;try{s.el.setPointerCapture(e.pointerId);}catch(err){}});
+ s.el.addEventListener("pointermove",function(e){
+  if(!s.drag)return;
+  var dx=e.clientX-s.lx;s.lx=e.clientX;s.moved=Math.max(s.moved,Math.abs(e.clientX-s.sx));
+  s.ang=Math.max(-11,Math.min(11,s.ang+dx*0.045));s.vel=dx*0.045;paint(s);play();
+ });
+ function end(){if(!s.drag)return;s.drag=false;s.suppress=s.moved>16;kick(s,s.vel*1.6||0.35);}
+ s.el.addEventListener("pointerup",end);
+ s.el.addEventListener("pointercancel",end);
+});
+/* capture on the grid (ancestor) so suppression beats the lightbox handler */
+grid.addEventListener("click",function(e){
+ var card=e.target.closest(".polaroid");if(!card)return;
+ var s=state[cards.indexOf(card)];
+ if(s&&s.suppress){e.preventDefault();e.stopPropagation();s.suppress=false;}
+},true);
+if("IntersectionObserver" in window&&grid)new IntersectionObserver(function(en){visible=en[0].isIntersecting;if(visible)play();}).observe(grid);
+document.addEventListener("visibilitychange",function(){if(!document.hidden)play();});
+window.addEventListener("resize",function(){state.forEach(function(s){if(!s.drag){s.ang=rest(s.i);paint(s);}});});
 })();
 </script>
 </body>
